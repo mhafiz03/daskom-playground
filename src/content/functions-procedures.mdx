@@ -1,0 +1,55 @@
+import Quiz from '../components/mdx/Quiz';
+
+# Fungsi & Prosedur
+
+Fungsi adalah blok kode yang dirancang untuk melakukan tugas tertentu. Fungsi dapat dipanggil berkali-kali dalam program, yang membantu mengurangi duplikasi kode.
+
+## Definisi Fungsi
+
+```c
+return_type nama_fungsi(parameter) {
+    // kode fungsi
+    return nilai;
+}
+```
+
+## Contoh Fungsi
+
+```c
+int tambah(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    int hasil = tambah(5, 3);
+    printf("%d", hasil); // Output: 8
+    return 0;
+}
+```
+
+## Prosedur (Void Function)
+
+Jika fungsi tidak mengembalikan nilai, kita menggunakan tipe data `void`.
+
+```c
+void sapa() {
+    printf("Halo!");
+}
+```
+
+<Quiz
+  questions={[
+    {
+      question: 'Kata kunci apa yang digunakan untuk fungsi yang tidak mengembalikan nilai?',
+      answer: 'void',
+    },
+    {
+      question: 'Apa yang digunakan untuk mengembalikan nilai dari fungsi?',
+      answer: 'return',
+    },
+    {
+      question: 'Bagian fungsi yang menerima input disebut?',
+      answer: 'parameter',
+    },
+  ]}
+/>

@@ -1,0 +1,52 @@
+import Quiz from '../components/mdx/Quiz';
+
+# Percabangan (If-Else)
+
+Percabangan digunakan untuk mengambil keputusan dalam program. Dengan percabangan, kita bisa mengatur kode mana yang akan dieksekusi berdasarkan kondisi tertentu.
+
+## Struktur If
+
+```c
+if (kondisi) {
+    // kode yang dijalankan jika kondisi benar (true)
+}
+```
+
+## Struktur If-Else
+
+```c
+if (kondisi) {
+    // kode jika kondisi benar
+} else {
+    // kode jika kondisi salah
+}
+```
+
+## Struktur Else-If
+
+```c
+if (kondisi1) {
+    // kode jika kondisi1 benar
+} else if (kondisi2) {
+    // kode jika kondisi2 benar
+} else {
+    // kode jika semua kondisi salah
+}
+```
+
+<Quiz
+  questions={[
+    {
+      question: 'Kata kunci apa yang digunakan untuk mengecek kondisi pertama kali?',
+      answer: 'if',
+    },
+    {
+      question: 'Kata kunci apa yang digunakan untuk menangani kondisi jika "if" bernilai salah?',
+      answer: 'else',
+    },
+    {
+      question: 'Simbol apa yang digunakan untuk membandingkan kesamaan dua nilai dalam kondisi?',
+      answer: '==',
+    },
+  ]}
+/>

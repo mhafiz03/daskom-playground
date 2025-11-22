@@ -1,0 +1,46 @@
+import MultipleChoice from '../components/mdx/MultipleChoice';
+import FillInBlank from '../components/mdx/FillInBlank';
+
+# Introduction to C Programming
+
+Welcome to the interactive C programming course! In this lesson, we'll cover the basics of C syntax and structure.
+
+## What is C?
+
+C is a general-purpose programming language that is extremely popular, simple, and flexible. It is machine-independent, structured programming language which is used extensively in various applications.
+
+<MultipleChoice
+  question="Which of the following is NOT a feature of C?"
+  options={["Object-Oriented", "Structured", "Machine Independent", "Mid-level"]}
+  correctAnswer="Object-Oriented"
+/>
+
+## Basic Syntax
+
+Every C program consists of the following parts:
+- Preprocessor Commands
+- Functions
+- Variables
+- Statements & Expressions
+- Comments
+
+Let's look at a simple "Hello World" program:
+
+```c
+#include <stdio.h>
+
+int main() {
+   /* my first program in C */
+   printf("Hello, World! \n");
+   return 0;
+}
+```
+
+<FillInBlank
+  text="The ___ function is the entry point of every C program. The ___ library is included to use the printf function."
+  answers={["main", "stdio.h"]}
+/>
+
+## Conclusion
+
+You've learned the very basics of C. In the next lesson, we'll dive deeper into variables and data types.

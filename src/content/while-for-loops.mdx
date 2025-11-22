@@ -1,0 +1,52 @@
+import Quiz from '../components/mdx/Quiz';
+
+# Perulangan (Loops)
+
+Perulangan memungkinkan kita untuk mengeksekusi blok kode berulang kali selama kondisi tertentu terpenuhi.
+
+## For Loop
+
+Digunakan ketika kita tahu berapa kali perulangan akan terjadi.
+
+```c
+for (int i = 0; i < 5; i++) {
+    printf("%d\n", i);
+}
+```
+
+## While Loop
+
+Digunakan ketika kita tidak tahu pasti berapa kali perulangan akan terjadi, tetapi kita tahu kondisinya.
+
+```c
+while (kondisi) {
+    // kode yang diulang
+}
+```
+
+## Do-While Loop
+
+Mirip dengan while, tetapi kode akan dijalankan setidaknya satu kali sebelum kondisi dicek.
+
+```c
+do {
+    // kode yang diulang
+} while (kondisi);
+```
+
+<Quiz
+  questions={[
+    {
+      question: 'Loop mana yang paling cocok jika kita tahu jumlah iterasinya?',
+      answer: 'for',
+    },
+    {
+      question: 'Loop mana yang mengeksekusi kode minimal satu kali?',
+      answer: 'do-while',
+    },
+    {
+      question: 'Apa yang terjadi jika kondisi dalam while loop selalu benar?',
+      answer: 'infinite loop',
+    },
+  ]}
+/>

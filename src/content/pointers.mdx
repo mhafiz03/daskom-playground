@@ -1,0 +1,47 @@
+import Quiz from '../components/mdx/Quiz';
+
+# Pointer
+
+Pointer adalah variabel yang menyimpan alamat memori dari variabel lain. Ini adalah fitur yang sangat kuat dalam C.
+
+## Deklarasi Pointer
+
+Menggunakan simbol `*`.
+
+```c
+int *ptr; // Pointer ke integer
+```
+
+## Mengambil Alamat
+
+Menggunakan simbol `&`.
+
+```c
+int angka = 10;
+ptr = &angka; // ptr sekarang menyimpan alamat dari variabel angka
+```
+
+## Dereferencing
+
+Mengakses nilai yang disimpan di alamat yang ditunjuk oleh pointer menggunakan `*`.
+
+```c
+printf("%d", *ptr); // Output: 10
+```
+
+<Quiz
+  questions={[
+    {
+      question: 'Simbol apa yang digunakan untuk mendeklarasikan pointer?',
+      answer: '*',
+    },
+    {
+      question: 'Simbol apa yang digunakan untuk mendapatkan alamat variabel?',
+      answer: '&',
+    },
+    {
+      question: 'Apa yang disimpan oleh variabel pointer?',
+      answer: 'Alamat memori',
+    },
+  ]}
+/>

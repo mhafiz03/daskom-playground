@@ -1,0 +1,43 @@
+import Quiz from '../components/mdx/Quiz';
+
+# Array
+
+Array adalah kumpulan variabel dengan tipe data yang sama yang disimpan dalam lokasi memori yang berurutan.
+
+## Deklarasi Array
+
+```c
+int angka[5]; // Array integer dengan ukuran 5
+```
+
+## Inisialisasi Array
+
+```c
+int angka[5] = {10, 20, 30, 40, 50};
+```
+
+## Mengakses Elemen Array
+
+Elemen array diakses menggunakan indeks, dimulai dari 0.
+
+```c
+printf("%d", angka[0]); // Output: 10
+angka[2] = 100; // Mengubah nilai elemen ke-3 menjadi 100
+```
+
+<Quiz
+  questions={[
+    {
+      question: 'Indeks array dimulai dari angka berapa?',
+      answer: '0',
+    },
+    {
+      question: 'Bagaimana cara mendeklarasikan array integer bernama "data" dengan ukuran 10?',
+      answer: 'int data[10];',
+    },
+    {
+      question: 'Apa yang terjadi jika kita mengakses indeks di luar ukuran array?',
+      answer: 'undefined behavior',
+    },
+  ]}
+/>

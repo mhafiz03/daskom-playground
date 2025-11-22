@@ -25,7 +25,7 @@ const CLayout: React.FC<CLayoutProps> = ({ children }) => {
 					pointerEvents: isOpen ? 'auto' : 'none',
 				}}
 				onMouseLeave={() =>
-					setIsOpen((isOpen) => false)
+					setIsOpen(false)
 				}>
 				<motion.nav
 					animate={isOpen ? 'open' : 'closed'}
@@ -36,7 +36,7 @@ const CLayout: React.FC<CLayoutProps> = ({ children }) => {
 			<div
 				className='absolute'
 				onMouseEnter={() =>
-					setIsOpen((isOpen) => true)
+					setIsOpen(true)
 				}>
 				<motion.nav
 					animate={isOpen ? 'closed' : 'open'}
@@ -48,8 +48,8 @@ const CLayout: React.FC<CLayoutProps> = ({ children }) => {
 			<div className='invisible w-auto group-hover:w-92'>
 				<CSideNavClosed />
 			</div>
-			<div className='bg-white dark:bg-[#1e1e1e] dark:text-white text-black flex'>
-				<main className='p-6'>{children}</main>
+			<div className='bg-white dark:bg-[#1e1e1e] dark:text-white text-black flex flex-1 w-full overflow-hidden'>
+				<main className='p-6 flex-1 overflow-hidden'>{children}</main>
 
 				{/* Editor and Console */}
 				<CEditorConsole isVisible={true} />

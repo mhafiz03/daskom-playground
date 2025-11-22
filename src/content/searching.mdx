@@ -1,0 +1,39 @@
+import Quiz from '../components/mdx/Quiz';
+
+# Searching (Pencarian)
+
+Searching adalah proses menemukan lokasi elemen tertentu dalam kumpulan data.
+
+## Linear Search
+
+Memeriksa setiap elemen satu per satu dari awal hingga akhir. Sederhana tapi lambat untuk data besar.
+
+```c
+for (int i = 0; i < n; i++) {
+    if (arr[i] == key) {
+        return i; // Ditemukan
+    }
+}
+return -1; // Tidak ditemukan
+```
+
+## Binary Search
+
+Hanya bekerja pada data yang **sudah terurut**. Membagi data menjadi dua bagian berulang kali. Jauh lebih cepat daripada Linear Search.
+
+<Quiz
+  questions={[
+    {
+      question: 'Algoritma pencarian mana yang mengharuskan data terurut?',
+      answer: 'Binary Search',
+    },
+    {
+      question: 'Algoritma pencarian mana yang memeriksa setiap elemen satu per satu?',
+      answer: 'Linear Search',
+    },
+    {
+      question: 'Berapa kompleksitas waktu Linear Search dalam kasus terburuk?',
+      answer: 'O(n)',
+    },
+  ]}
+/>

@@ -1,0 +1,42 @@
+import Quiz from '../components/mdx/Quiz';
+
+# Fungsi Rekursif
+
+Fungsi rekursif adalah fungsi yang memanggil dirinya sendiri. Ini berguna untuk memecahkan masalah yang dapat dipecah menjadi sub-masalah yang lebih kecil dengan jenis yang sama.
+
+## Struktur Dasar
+
+Fungsi rekursif harus memiliki:
+1.  **Base Case**: Kondisi berhenti agar tidak terjadi infinite loop.
+2.  **Recursive Case**: Pemanggilan fungsi itu sendiri dengan parameter yang mendekati base case.
+
+## Contoh: Faktorial
+
+Faktorial dari n (n!) adalah n * (n-1) * ... * 1.
+
+```c
+int faktorial(int n) {
+    if (n == 0) {
+        return 1; // Base case
+    } else {
+        return n * faktorial(n - 1); // Recursive case
+    }
+}
+```
+
+<Quiz
+  questions={[
+    {
+      question: 'Apa yang terjadi jika fungsi rekursif tidak memiliki base case?',
+      answer: 'Stack Overflow',
+    },
+    {
+      question: 'Apa nama kondisi yang menghentikan rekursi?',
+      answer: 'Base Case',
+    },
+    {
+      question: 'Berapa hasil dari faktorial(3)?',
+      answer: '6',
+    },
+  ]}
+/>

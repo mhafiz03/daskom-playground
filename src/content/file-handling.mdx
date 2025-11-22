@@ -1,0 +1,57 @@
+import Quiz from '../components/mdx/Quiz';
+
+# File Handling
+
+C menyediakan fungsi untuk membuat, membuka, membaca, dan menulis file.
+
+## Membuka File
+
+Menggunakan fungsi `fopen()`.
+
+```c
+FILE *fptr;
+fptr = fopen("filename.txt", "mode");
+```
+
+Mode:
+*   `"r"`: Read (Membaca)
+*   `"w"`: Write (Menulis, menimpa file jika ada)
+*   `"a"`: Append (Menambahkan data di akhir file)
+
+## Menulis ke File
+
+```c
+fprintf(fptr, "Hello World");
+```
+
+## Membaca dari File
+
+```c
+char buffer[100];
+fgets(buffer, 100, fptr);
+```
+
+## Menutup File
+
+Penting untuk menutup file setelah selesai digunakan.
+
+```c
+fclose(fptr);
+```
+
+<Quiz
+  questions={[
+    {
+      question: 'Fungsi apa yang digunakan untuk membuka file?',
+      answer: 'fopen',
+    },
+    {
+      question: 'Mode apa yang digunakan untuk membaca file?',
+      answer: 'r',
+    },
+    {
+      question: 'Fungsi apa yang digunakan untuk menutup file?',
+      answer: 'fclose',
+    },
+  ]}
+/>
